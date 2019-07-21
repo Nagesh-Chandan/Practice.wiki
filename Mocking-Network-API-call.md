@@ -49,6 +49,6 @@ class NetworkSessionMock: NetworkSession {
         completionHandler(data, error)
     }
 }
-No assumptions are made about the internals of URLSession, and we now have a much more stronger API contract between NetworkManager and its underlying session as well 👍.
 ```
+No assumptions are made about the internals of URLSession, and we now have a much more stronger API contract between NetworkManager and its underlying session as well 👍.
 
