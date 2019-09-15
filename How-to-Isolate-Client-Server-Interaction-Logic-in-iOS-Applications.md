@@ -1,0 +1,1 @@
+https://www.toptal.com/ios/isolate-client-server-interaction-logic-ios
